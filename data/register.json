@@ -1,0 +1,10 @@
+{
+  "asOf": "[date]",
+  "counts": {
+    "landSurveyors": 42,
+    "nonPracticing": 2,
+    "inTraining": 53,
+    "technicians": 17
+  },
+  "entries": []
+}

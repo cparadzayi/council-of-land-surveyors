@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find a Surveyor | Council of Land Surveyors of Zimbabwe</title>
+<meta name="description" content="Search the register of land surveyors, non-practising land surveyors, surveyors-in-training and survey technicians.">
+<meta name="theme-color" content="#0B6B1F">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="wrap">
+<span>Statutory body under the Land Surveyors Act [Chapter 27:06]</span>
+<span class="topright"><span id="net" class="badge" hidden>Offline: showing saved pages</span><button id="install" class="linkbtn" hidden type="button">Install app</button><a href="members-cpd.html#login">Member Login</a></span>
+</div></div>
+<header class="head"><div class="wrap">
+<a class="brand" href="index.html"><img src="img/logo.png" alt="Council of Land Surveyors of Zimbabwe" width="230" height="89"></a>
+<button id="menubtn" class="menubtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="about.html">About the Council</a><a href="find-a-surveyor.html" aria-current="page">Find a Surveyor</a><a href="become-a-surveyor.html">Become a Surveyor</a><a href="conduct-and-complaints.html">Conduct and Complaints</a><a href="legislation.html">Legislation</a><a href="members-cpd.html">Members and CPD</a><a href="notices.html">Notices</a><a href="contact.html">Contact</a></nav>
+</div></header>
+<main id="main">
+<section class="pagehead"><div class="wrap"><h1>Find a Surveyor</h1><p>Always check a surveyor's registration before commissioning survey work.</p></div></section>
+<section class="wrap block">
+<form id="regform" class="filters" role="search" onsubmit="return false">
+<div><label for="q">Name, firm or town</label><input id="q" type="search" autocomplete="off"></div>
+<div><label for="cat">Category</label><select id="cat">
+<option value="">All categories</option>
+<option>Land Surveyor</option>
+<option>Non-practising Land Surveyor</option>
+<option>Land Surveyor-in-Training</option>
+<option>Land Survey Technician</option></select></div>
+</form>
+<p class="muted" id="regmeta" aria-live="polite">Register last updated: <span data-asof>[date]</span></p>
+<div class="scroll"><table class="tbl"><thead><tr><th>Name</th><th>Category</th><th>Firm</th><th>Town</th><th>Contact</th></tr></thead><tbody id="regbody"></tbody></table></div>
+<p id="regempty" class="note" hidden>No entries match. If someone claims to be registered but is not listed, <a href="contact.html">contact the Council</a>.</p>
+<p class="muted">This register works offline using the last copy saved on your device.</p>
+</section>
+
+</main>
+<footer class="foot"><div class="wrap">
+<div><strong>Council of Land Surveyors of Zimbabwe</strong><br>Suite 505/507, Fifth Floor, Regal Star House<br>25 George Silundika Avenue, Harare<br>P.O. Box HR 5446, Harare</div>
+<div>info@counciloflandsurveyors.co.zw<br>+263 (04) 255 745<br>+263 (04) 2918 496<br>+263 774 473 306<br>+263 778 427 150</div>
+<div><a href="conduct-and-complaints.html">Make a complaint</a><br><a href="legislation.html">Legislation</a><br><a href="notices.html">Notices</a><br><a href="contact.html">Contact</a></div>
+</div>
+<div class="wrap copy">Copyright 2026 Council of Land Surveyors</div></footer>
+<script src="js/app.js"></script>
+</body>
+</html>
