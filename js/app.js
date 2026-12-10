@@ -43,6 +43,25 @@
     return n;
   }
 
+  // Contact cell: email and phone as links (plain text if an address looks malformed)
+  function contactCell(e) {
+    var td = el('td', null, 'contact');
+    var emails = Array.isArray(e.email) ? e.email : (e.email ? [e.email] : []);
+    emails.forEach(function (m) {
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m);
+      var a = el(ok ? 'a' : 'span', m);
+      if (ok) a.href = 'mailto:' + m;
+      td.appendChild(a);
+    });
+    if (e.phone) {
+      var p = el('a', e.phone);
+      p.href = 'tel:' + e.phone.replace(/[^\d+]/g, '');
+      td.appendChild(p);
+    }
+    if (!emails.length && !e.phone && e.contact) td.textContent = e.contact;
+    return td;
+  }
+
   // Register: counts, as-of date, search table
   var needsRegister = $('[data-count]') || $('#regbody') || $('[data-asof]');
   if (needsRegister) {
@@ -60,10 +79,11 @@
         body.textContent = '';
         var shown = 0;
         entries.forEach(function (e) {
-          var hay = [e.name, e.firm, e.town].join(' ').toLowerCase();
+          var hay = [e.name, e.firm, e.sector, e.address, e.town].join(' ').toLowerCase();
           if ((t && hay.indexOf(t) < 0) || (c && e.category !== c)) return;
           var tr = el('tr');
-          [e.name, e.category, e.firm, e.town, e.contact].forEach(function (v) { tr.appendChild(el('td', v || '')); });
+          [e.name, e.category, e.firm || e.sector, e.address, e.town].forEach(function (v) { tr.appendChild(el('td', v || '')); });
+          tr.appendChild(contactCell(e));
           body.appendChild(tr); shown++;
         });
         empty.hidden = shown > 0;

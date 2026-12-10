@@ -1,6 +1,6 @@
 // Service worker: offline support for the CLSZ site.
 // Bump VERSION whenever any file changes so devices fetch the new copies.
-const VERSION = 'clsz-v1';
+const VERSION = 'clsz-v2';
 const PRECACHE = [
   "./",
   "about.html",

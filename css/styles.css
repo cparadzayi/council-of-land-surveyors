@@ -82,3 +82,4 @@ nav a{padding:14px 4px;border-bottom:1px solid var(--line)}
 .brand img{height:72px}
 }
 @media print{.topbar,.head,.foot,.btns{display:none}}
+.tbl td.contact a,.tbl td.contact span{display:block;word-break:break-all}

@@ -9,7 +9,7 @@ Plain HTML, CSS and JavaScript. No PHP, no database, so the WordPress mysqli err
 4. On Chrome/Edge/Android an "Install app" link appears in the top bar. On iPhone: Share, then Add to Home Screen.
 
 ## Update content
-- Register: edit `data/register.json`. Each entry: name, category (Land Surveyor, Non-practising Land Surveyor, Land Surveyor-in-Training or Land Survey Technician), firm, town, contact. Update `asOf` and `counts` at the same time.
+- Register: edit `data/register.json`. Each entry: name, category (Land Surveyor, Non-practising Land Surveyor, Land Surveyor-in-Training or Land Survey Technician), sector, firm, address, town, email (a list) and phone. Update `asOf` and `counts` at the same time.
 - Notices: edit `data/notices.json`. Each item: title, date (YYYY-MM-DD), category (Council notice, Vacancy or Procurement), optional url and closing date.
 - Legislation PDFs: put them in a `docs` folder, then link them in `legislation.html`.
 - Text in square brackets is a placeholder for the Council to fill in.
